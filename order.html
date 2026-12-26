@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Оформить заказ — Книжный дом «Литера»</title>
+  <meta name="description" content="Форма онлайн-заказа и бронирования книг в магазине «Литера», а также ответы на частые вопросы о доставке.">
+</head>
+<body>
+  <a href="#main">Перейти к основному содержимому</a>
+
+  <header>
+    <p><strong>Книжный дом «Литера»</strong></p>
+    <nav aria-label="Основная навигация">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог книг</a></li>
+        <li><a href="order.html" aria-current="page">Оформить заказ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1>Оформление заказа на книгу</h1>
+
+    <section>
+      <h2>Заявка на покупку или бронь</h2>
+      <p>Заполните все обязательные поля формы, и наш менеджер свяжется с вами для подтверждения заказа.</p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Контактные данные покупателя</legend>
+
+          <p>
+            <label for="customer-name">Ваше имя:</label>
+            <input type="text" id="customer-name" name="customer_name" autocomplete="name" required>
+          </p>
+
+          <p>
+            <label for="customer-email">Электронная почта:</label>
+            <input type="email" id="customer-email" name="customer_email" autocomplete="email" required>
+          </p>
+
+          <p>
+            <label for="customer-phone">Телефон (11 цифр, начиная с 7 или 8):</label>
+            <input type="tel" id="customer-phone" name="customer_phone" pattern="[78][0-9]{10}" title="Введите 11 цифр без пробелов, например: 89991234567" required>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Параметры заказа</legend>
+
+          <p>
+            <label for="book-choice">Выберите или введите название книги:</label>
+            <input type="text" id="book-choice" name="book_choice" list="books-list" required>
+            <datalist id="books-list">
+              <option value="Мастер и Маргарита"></option>
+              <option value="Пикник на обочине"></option>
+              <option value="Design Patterns"></option>
+              <option value="Преступление и наказание"></option>
+            </datalist>
+          </p>
+
+          <p>
+            <label for="delivery-date">Желаемая дата получения:</label>
+            <input type="date" id="delivery-date" name="delivery_date" required>
+          </p>
+
+          <p>Способ получения:</p>
+          <p>
+            <input type="radio" id="pickup" name="delivery_type" value="pickup" checked>
+            <label for="pickup">Самовывоз из магазина</label>
+          </p>
+          <p>
+            <input type="radio" id="courier" name="delivery_type" value="courier">
+            <label for="courier">Курьерская доставка</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <button type="submit">Отправить заявку</button>
+        </p>
+      </form>
+    </section>
+
+    <section>
+      <h2>Часто задаваемые вопросы</h2>
+
+      <details>
+        <summary>Сколько стоит курьерская доставка?</summary>
+        <p>Доставка по городу стоит 300 рублей. При заказе на сумму от 2500 рублей доставка осуществляется бесплатно.</p>
+      </details>
+
+      <details>
+        <summary>Можно ли заказать книгу, которой нет в каталоге?</summary>
+        <p>Да, укажите название книги и автора в поле выбора книги, и мы проверим возможность индивидуального заказа у издательства.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <time datetime="2026">2026</time> Книжный дом «Литера». Все права защищены.</p>
+    <p><a href="catalog.html">Посмотреть полный каталог книг</a></p>
+  </footer>
+</body>
+</html>
